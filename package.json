@@ -1,0 +1,12 @@
+{
+  "name": "my-simple-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix api\" \"npm run dev --prefix website\"",
+    "install:all": "npm install && cd api && npm install && cd ../website && npm install",
+    "init-db": "npm run init-db --prefix api"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
